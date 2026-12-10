@@ -1,5 +1,5 @@
 {
-    "version": "0.10.4",
+    "version": "0.10.5",
     "description": "Coding agent for DeepSeek models that runs in your terminal.",
     "homepage": "https://deepseek-tui.com/en",
     "license": "MIT",
@@ -9,12 +9,12 @@
     "architecture": {
         "64bit": {
             "url": [
-                "https://github.com/Hmbown/CodeWhale/releases/download/v0.10.4/codewhale-tui-windows-x64.exe#/codewhale-tui.exe",
-                "https://github.com/Hmbown/CodeWhale/releases/download/v0.10.4/codewhale-windows-x64.exe#/codewhale.exe"
+                "https://github.com/Hmbown/CodeWhale/releases/download/v0.10.5/codewhale-tui-windows-x64.exe#/codewhale-tui.exe",
+                "https://github.com/Hmbown/CodeWhale/releases/download/v0.10.5/codewhale-windows-x64.exe#/codewhale.exe"
             ],
             "hash": [
-                "9b779506b8600ed8fe05c661e2769bcce5166fa6a59179c07dcdb34fad053a93",
-                "9b779506b8600ed8fe05c661e2769bcce5166fa6a59179c07dcdb34fad053a93"
+                "61045c29b3d73ae6be5d847c37bdfef1ab995eb96544016cbb312892563440bc",
+                "61045c29b3d73ae6be5d847c37bdfef1ab995eb96544016cbb312892563440bc"
             ]
         }
     },
