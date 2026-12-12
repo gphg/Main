@@ -1,12 +1,12 @@
 {
-    "version": "1.9.1",
+    "version": "1.10.0",
     "description": "Minimal terminal coding harness",
     "homepage": "https://pi.dev",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/earendil-works/pi/releases/download/v1.9.1/pi-windows-x64.zip",
-            "hash": "3262b7e7dfb038ed1875f0617e31c13e6ef553d8e2fb0ce597995075f672d835"
+            "url": "https://github.com/earendil-works/pi/releases/download/v1.10.0/pi-windows-x64.zip",
+            "hash": "ebfb395df6253aebf410f1efb27c8bc763d126b525f6a6b0adef6b952e5761cb"
         }
     },
     "bin": "pi.exe",
