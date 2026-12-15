@@ -1,12 +1,12 @@
 {
-    "version": "3.0.0",
+    "version": "3.0.2",
     "description": "A retro terminal music player inspired by Winamp.",
     "homepage": "https://www.cliamp.stream",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/bjarneo/cliamp/releases/download/v3.0.0/cliamp-windows-amd64.exe#/cliamp.exe",
-            "hash": "4151bdf8ba0fc4994fc397d704e0f73ae6896973dd0b228c99c349b3dbbdd0ff"
+            "url": "https://github.com/bjarneo/cliamp/releases/download/v3.0.2/cliamp-windows-amd64.exe#/cliamp.exe",
+            "hash": "57976bec36a29a78ba0b4b7a381e2513c5327494221a5662bba7f47843afdc41"
         }
     },
     "bin": "cliamp.exe",
